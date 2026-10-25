@@ -229,7 +229,7 @@ The repository includes a curated collection of **21 executable Jupyter notebook
 | | `18_powerfactory_cosim_setup.ipynb` | DIgSILENT PowerFactory load flow co-simulation setup with transparent mock fallback. |
 | | `19_online_fmus_and_fmi_standards.ipynb` | Downloading and executing official Modelica Association FMI Cross-Check FMUs. |
 
-*See the full [Curriculum Roadmap & Learning Paths](https://energysim.readthedocs.io/en/latest/notebooks-roadmap/) on ReadTheDocs.*
+*See all notebooks, with a suggested learning path, in the [Notebooks and examples](https://energysim.readthedocs.io/en/latest/notebooks-gallery/) guide on ReadTheDocs.*
 
 ---
 

@@ -1,7 +1,7 @@
 # Notebooks and examples
 
-Twenty-one Jupyter notebooks (00-20) ship with the repository; see the
-[notebook roadmap](notebooks-roadmap.md) for the assessment, the quality bar and the wave plan. Notebooks are authored as
+Twenty-one Jupyter notebooks (00-20) ship with the repository; a suggested
+learning path follows the table. Notebooks are authored as
 percent-format sources in `scripts/notebook_src/` and built into `examples/notebooks/` with
 `python scripts/build_notebooks.py` (use `--check` to syntax-check the sources without writing). Notebooks 01-07 were
 produced by the legacy `scripts/generate_notebooks.py` and are being migrated to the new path. The notebooks are executed
@@ -64,3 +64,13 @@ Wave 1 notebooks are to be written to skip cells whose optional dependencies are
 
 Each directory has its own README with the run command. The smoke test skips examples that need a proprietary engine
 (PowerFactory, MATLAB / Octave) when it is not installed.
+
+## Suggested learning path
+
+| Stage | Notebooks | Focus |
+|---|---|---|
+| Foundations | 00, 01, 03 | The engine, signals, units, custom models |
+| Single assets, fleets | 06, 08, 09, 10, 11, 20 | Physics and aggregation of BESS, EV, heat-pump and PV fleets |
+| Grids | 02, 12, 13, 15 | pandapower, PyPSA, OpenDSS, hosting capacity, solver comparisons |
+| Multi-energy and adequacy | 05, 07, 13, 14 | District heat, gas, hydrogen, cold-snap adequacy |
+| Integration | 04, 16-19 | Custom simulator adapters, FMU, Octave/MATLAB and PowerFactory co-simulation |

@@ -104,7 +104,6 @@ nav:
       - Safe Mode & Trust Model: safe-mode.md
 
   - Tutorials & Case Studies:
-      - Learning Roadmap & Curricula: notebooks-roadmap.md
       - Interactive Notebook Gallery: notebooks-gallery.md
 
   - Architecture & Reference:
